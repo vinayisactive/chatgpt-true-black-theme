@@ -1,0 +1,72 @@
+:root,
+[data-theme],
+[data-theme="dark"] {
+  --bg-primary: black !important;
+  --bg-secondary: black !important;
+  --bg-tertiary: #black !important;
+  --bg-hover: #black !important;
+
+  --text-primary: #eaeaea !important;
+  --text-secondary: #b5b5b5 !important;
+
+  --border-primary: #black !important;
+  --border-secondary: #black !important;
+}
+
+html,
+body {
+  background-color: var(--bg-primary) !important;
+}
+
+nav,
+aside {
+  background-color: var(--bg-secondary) !important;
+  border-right: 1px solid var(--border-primary) !important;
+}
+
+main {
+  background-color: var(--bg-primary) !important;
+}
+
+header {
+  background-color: var(--bg-secondary) !important;
+  border-bottom: 1px solid var(--border-primary) !important;
+}
+
+article,
+div[class*="message"] {
+  background-color: var(--bg-primary) !important;
+}
+
+textarea,
+input {
+  background-color: #000000 !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-primary) !important;
+}
+
+button:hover {
+  background-color: #111111 !important;
+}
+
+
+#sidebar-header{
+    background-color: var( --bg-primary) !important; 
+}
+
+.touch\:px-1\.5 {
+  background-color: var( --bg-primary) !important; 
+}
+
+.sticky {
+    background-color: var( --bg-primary) !important; 
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #222222;
+  border-radius: 4px;
+}

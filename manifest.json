@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT True Black Theme",
+  "description": "Forces a pure black theme on ChatGPT (chat, sidebar, topbar)",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
